@@ -1,0 +1,17 @@
+{
+  "annotations": {
+    "list": []
+  },
+  "panels": [
+    {
+      "type": "graph",
+      "title": "Error Rate",
+      "targets": [
+        {
+          "expr": "rate(http_requests_total{job='enterprise-app', status=~'5..'}[5m])"
+        }
+      ]
+    }
+  ],
+  "schemaVersion": 16
+}

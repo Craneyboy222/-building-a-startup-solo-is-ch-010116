@@ -1,0 +1,11 @@
+/*
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: grafana-dashboards
+data:
+  dashboard.json: |
+    {
+      "dashboard": "Example dashboard JSON configuration"
+    }
+*/

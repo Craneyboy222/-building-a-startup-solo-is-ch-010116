@@ -1,0 +1,9 @@
+version: '2.1'
+
+jobs:
+  security-scan:
+    docker:
+      - image: owasp/zap2docker-stable
+    steps:
+      - checkout
+      - run: zap-baseline.py -t http://app.example.com

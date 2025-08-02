@@ -1,0 +1,14 @@
+version: '3'
+services:
+  app:
+    image: enterprise-app:latest
+    ports:
+      - "3000:3000"
+    environment:
+      NODE_ENV: production
+      API_URL: https://api.example.com
+    logging:
+      driver: 'json-file'
+      options:
+        max-size: '10m'
+        max-file: '3'
